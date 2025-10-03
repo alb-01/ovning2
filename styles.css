@@ -1,0 +1,40 @@
+body {
+    background-color: #112d4e;
+    font-family: Verdana, sans-serif;
+    color: black;
+    margin: 0;
+    padding: 0;
+}
+
+header,
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #3f72af;
+    color: white;
+}
+
+section {
+    display: flex;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+article {
+    flex: 1;
+    background-color: #f9f7f7;
+    padding: 1rem;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+a {
+    color: #f9a826;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #d48806;
+}
